@@ -1,6 +1,6 @@
 # MELTY BLOOD
 
-纷争前线武士插件　·　0.2.0.0　·　国服卫月 API 15
+纷争前线武士插件　·　0.3.0.0　·　国服卫月 API 15
 
 **使用风险**　[国服规则](https://ff.web.sdo.com/bbs/)禁止自动攻击类第三方插件，使用存在账号处罚风险。本项目未经官方授权。首次加载为观察模式。自动模式可发起攻击、消耗极限槽、突进、打断自身读条或解除自身防御。
 
@@ -11,6 +11,13 @@ https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/repo.json
 ```
 
 在卫月设置的自定义插件仓库中添加上述地址，保存后刷新插件列表并搜索 MELTY BLOOD。若曾经通过开发插件加载，请先关闭同名开发版，避免重复加载。
+
+## 0.3 更新
+
+- 基础连击交给 PR 的 Ahxq。插件只评估收尾，跳过防御中的敌人，包括猛击、斩铁剑和范围击倒计数。攻击其他敌人可能产生范围波及。请关闭其他插件和 Ahxq 的重复斩杀功能。
+- 独立窗口显示下一招、施法目标、预计击倒角色、未出手原因及上次请求结果。对方回血、距离变化、开启防御等为客户端观测。未确认击倒时无法判定服务器结算原因。
+- PR 运行状态和当前 Ahxq 选择分开显示。只读当前 ACR 名称与公开作者信息，不能确认时会提示。不会代开或切换循环。没有 PR 仍可单独判断斩杀。
+- 狼狱停船场切武士并手动选中木人。每次进场默认 10% 体力模拟，可用按钮或 /melty dummy 10、/melty dummy 80、/melty dummy guard 测试。模拟最大体力为 60,000，只预览，不暂停 PR、不计战绩。/melty dummy real 恢复真实体力，自动模式下会实际用技能。已保存的自动模式在更新后仍然有效。
 
 ## 面板与战绩
 
@@ -24,4 +31,6 @@ https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/repo.json
 
 已完成离线规则测试和模拟宿主加载，未进行实战验证。此仓库仅发布二进制安装包、卫月仓库清单及本说明。
 
-`MeltyBlood-0.2.0.0.zip` 的 SHA-256 为 `08b60b16264d34aa9495979c7d1b4a8c03ae9c6bef5ba834e2ef7363aef5d96e`。
+`MeltyBlood-0.3.0.0.zip` 的 SHA-256 为 `98ce5cf909a90e1f60e95e766ca32bf8ebd6d2bc85d79cd4daf185390bcf620b`。
+
+
