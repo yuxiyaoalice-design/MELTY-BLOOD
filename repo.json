@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "MELTY BLOOD",
+    "Name": "MELTY BLOOD",
+    "InternalName": "MeltyBlood",
+    "AssemblyVersion": "0.2.0.0",
+    "Punchline": "纷争前线 · 武士斩杀优先",
+    "Description": "武士斩杀预测、独立战绩窗与七夜／远野主题。/melty 打开控制台，/melty hud 切换战绩。首次为观察模式，自动模式会主动攻击并可能解除防御。国服禁止自动攻击插件，使用有封号风险。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Tags": [
+      "PvP",
+      "武士",
+      "纷争前线"
+    ],
+    "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.2.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.2.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.2.0.0.zip",
+    "LastUpdate": 1798362079,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "新增独立预测和击杀记录窗口，支持按近期血量变化预判、多人斩铁剑目标列表和七夜、远野双主题。"
+  }
+]
