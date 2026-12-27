@@ -3,25 +3,26 @@
     "Author": "MELTY BLOOD",
     "Name": "MELTY BLOOD",
     "InternalName": "MeltyBlood",
-    "AssemblyVersion": "0.3.0.0",
-    "Punchline": "纷争前线 · 武士斩杀优先",
-    "Description": "武士专用。显示下一招、目标、未斩杀原因及 PR 与 Ahxq 状态。跳过防御目标，不接管基础循环。支持狼狱停船场木人测试。/melty 打开控制台，/melty hud 切换战绩。首次为观察模式。自动模式会主动攻击并可能解除自身防御，有封号风险。",
+    "AssemblyVersion": "0.4.0.0",
+    "Punchline": "纷争前线 · 武士与机工士斩杀预测",
+    "Description": "武士与机工士随职业切换。机工士支持近期交防、自愈估计、短时掉血预测及独立战绩。跳过防御和无敌目标。支持狼狱木人。/melty 打开面板。每个职业首次为观察模式。自动模式会主动攻击并可能消耗极限槽、解除自身防御，有封号风险。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "Tags": [
       "PvP",
       "武士",
+      "机工士",
       "纷争前线"
     ],
     "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.3.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.3.0.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.3.0.0.zip",
-    "LastUpdate": 1798368196,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.4.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.4.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/MeltyBlood-0.4.0.0.zip",
+    "LastUpdate": 1798377928,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "狼狱木人模拟和实测。独立窗口显示下一招、目标、未出手原因及 PR 和 Ahxq 状态。跳过防御目标，移除基础连击。"
+    "Changelog": "新增机工士独立模式、交防和自愈估计、短时预测出手、无敌过滤以及逐人技能归因。原有武士配置保留。"
   }
 ]
