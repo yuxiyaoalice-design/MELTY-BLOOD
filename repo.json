@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.13.0.0",
+  "AssemblyVersion": "0.14.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.13.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.13.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.13.0.0.zip",
-  "LastUpdate": 1798531793,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
+  "LastUpdate": 1798532972,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "依据单人摄影实拍复盘与人像摄影理论全面迭代：1）重构 Brio 骨骼调姿为 3D 躯干对齐测地线瞄准（FromTo）+ 相机方位追踪头眼解算，彻底消除不同 /cpose 叠加导致的捂肚子/僵直机械臂/后仰断颈与手指外撇；2）升级为五角度避杂物取景（头肩区杂物惩罚）+ 85mm–115mm 长焦人像压缩 + 三分法眼线与视线留白闭环锁帧（防杂乱背景抢镜与切脚踝）；3）按 FFXIV 真实 0.0–1.0 灯光标度重新校准全套 8 组短光/伦勃朗/蝴蝶光三点棚拍灯位，禁用 Type 3 泛光并加入白衣/白天高光保护，消除过曝死白。"
+  "Changelog": "根治自动拍照“只拍到裙子/头顶出画”并强化 8 组姿势表现力：1）改用实时 Havok 骨架读取真实头部（j_kao）与眼部（j_f_eye_l/r）3D 世界坐标与真实帽顶高度，彻底摆脱 FFXIV Character.GetHeight() 仅返回约 1m 腰部枢纽高度的陷阱，同步修复三点棚拍灯位高度；2）将构图锁帧升级为 4 轮闭环视觉伺服（LockFrame），等待 Brio 调姿完全生效后再对真实眼线、头顶留白与焦段比例收敛，并设置防切头/防只拍裙子硬门槛（经 1280 次全 3D 虚拟 GPose 仿真 0 次切头/0 次眼线超差）；3）对照参考样片全面强化 8 种风格的手部、回眸、侧颜与 S 曲线轮廓，优化 16:9 宽屏半身/七分/全身景别比例。"
 }]
