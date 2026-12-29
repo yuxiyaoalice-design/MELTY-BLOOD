@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.10.0.0",
+  "AssemblyVersion": "0.11.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.10.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.10.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.10.0.0.zip",
-  "LastUpdate": 1798519422,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.11.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.11.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.11.0.0.zip",
+  "LastUpdate": 1798526514,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "新增一键合影，默认 Ctrl + F10。魔术回路中可调整快捷键、构图、灯光与姿势。原图保存到本机图片目录下的 TYPE-MOON 文件夹。"
+  "Changelog": "新增五种摄影风格和自动选景、4:5 竖幅裁切与 Brio V3 骨骼调姿，保留 GPose 加载修复与角色固定 CID。升级旧版本后请用新角色 CID 登记授权。"
 }]
