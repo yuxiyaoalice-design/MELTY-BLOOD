@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.22.0.0",
+  "AssemblyVersion": "0.23.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.22.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.22.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.22.0.0.zip",
-  "LastUpdate": 1798552829,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.23.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.23.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.23.0.0.zip",
+  "LastUpdate": 1798560607,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "拍照自动高清超分放大引擎 + 32 重世界大师摄影体系与视线留白 + TYPE-MOON 0.22 Celestial Atelier 架构级 UI 重置（全 13 阶段 100.00% 通关 / 12,500 项断言零回归）：1）新增零闪屏、零依赖原生摄影超分引擎 SuperRes（双通道防振铃 Lanczos-3 重采样 + 亮度通道保色 AMD FidelityFX CAS 自适应锐化 + 纯 C# 无损 PNG 编码），默认开启「2× 超清放大」并提供「原生 1× / 2× 超清 / 4K 旗舰（最高直出 3840px 真 4K，即使 3:4 竖裁亦可直出 2880×3840）」，同步接入自动拍照与 GPose 导演截图，实测 1080p→4K 仅约 105ms、微反差锐度提升 +93% 且 0 染剂色偏；2）汲取全球顶级人像、时尚与虚拟摄影金奖作品，编导体系由 24 重跃升至 32 重（新增张家诚新中式红青双廓 / 罗维西油画暗影 / 克鲁森蓝调雾夜 / 卡什双后廓雕塑肖像 / 蒂姆沃克童话 / 维斯安德森对称 / 徕卡 35mm 人文 / 虚拟摄影金奖），并上线「视线留白自动构图（Gaze Lead Room）」，角色侧看或看手时自动在视线前方预留呼吸空间告别撞墙构图；3）UI 架构彻底推倒重塑为 TYPE-MOON 0.22 Celestial Atelier：摒弃旧版窄侧栏与二级页签，升级为顶栏 5 项一站式直达导航 + 实时状态胶囊 + 全幅 Bento 网格；自动拍照页重构为三栏专业徕卡工坊（左栏风格矩阵与 3 档超分控制 / 中栏大尺寸实时光学取景与三灯雷达仪 / 右栏 6 枚大师快捷芯片与全 4 轴「姿/神/光/镜」实时语义监控），首页与武士/机工士战绩页全面同步焕新。"
+  "Changelog": "全 16 种族零骨骼畸变生物力学重铸 + 40 重世界大师摄影体系与彼得·赫利聚焦微眯眼神 + TYPE-MOON 0.23 Celestial Atelier II 界面升级（全 14 阶段 100.00% 通关 / 13,573 项核心断言 + 2,560 组仿真零警告）：1）针对 FF14 全 16 种族真实 .sklb 骨骼完成深度生物力学审计与修复，消除 398 项潜在骨骼/人体不和谐风险（从 398 告警清零至 0/1,061）：基于全种族真实脚掌倾角（-28°~-36°）实现自适应平脚接地告别悬空脚尖；利用 FF14 原生 n_hte_l/r 扭转辅助骨与前臂尺桡旋前分配彻底根除「麻花手腕（Candy-Wrapper）」与 >45° 折腕；引入尺度无关锁骨肩胛耦合（CoupleClavicle）与任意起始 .pose 极端耸肩归零（NeutralizeExtremeClavicles）；重算拇指解剖斜对掌轴、提升肘部防挤塌下限至 42°、升级全种族头部/胸腔 4 轮防穿模、修正翘二郎腿小腿防穿插（>11cm 间隙）、趴卧颈椎防反折与正坐对称性；2）编导库从 32 重跃升至 40 重世界大师与石之家体系（新增索尔莱特街色 / 欧文佩恩极简 / 赵基锡超现实 / 林德伯格黑白 / 阿维顿动感棚拍 / 莎拉月亮梦境 / 萨森几何硬影 / 麦柯里人文瞳光），新增彼得·赫利下睑微眯聚焦眼神（Squinch），并将服饰光学保护（自动感知/防死黑/防过曝/保染剂色）端到端打通至自动拍照与导演浮窗；3）UI 迭代至 0.23 Celestial Atelier II：光学取景器升级为雕塑感高级时装轮廓 + 焦段刻度 + K/R/F 灯位角色标签，自动拍照页右栏升级为「服饰光学护盾」4 档一键直控与 8 枚世界大师快捷芯片（2×4），首页同步升级动态间距徽章与 4 行摄影工坊实况。"
 }]
