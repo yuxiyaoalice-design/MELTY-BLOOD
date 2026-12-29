@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.20.0.0",
+  "AssemblyVersion": "0.21.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
-  "LastUpdate": 1798547498,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.21.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.21.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.21.0.0.zip",
+  "LastUpdate": 1798549205,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "摄影审美防串色重构 + 12,094 项全模态自然语言 100.00% 通关 + TYPE-MOON 0.20 月相观星台 UI 全面迭代：1）基于大样本艺术肖像、姿态分布与实拍案例回放，3,024 项摄影素材库回归全部通关（864 条历史失败全部清零，0 回归）；所有彩光风格（绯夜回眸/霓虹双色/窗影侧颜/伦勃朗/月下独影及扩展风格）全面改用窄束切边聚光（SpotLight 38°-48°）搭配瓷白柔光面主灯与白衣高光防护，彻底根除石墙与肤色红粉串色；校准白昼微光中性白与宽檐帽防遮眼手部安全高度，强化背景防穿帮与路人扣分权重；2）自然语言导演引擎全面重构，660 项真实玩家口语对抗审计由 52.3% 飙升至 100.0%（联合 555 OOD + 5,752 红队 + 1,707 自训 + 3,024 回放 + 396 单测共 12,094 项全部 100.00% 通过）：原生支持「把X换成Y / 关掉X」替换与局部否定、「不要两只手都举只举左手」单侧保留、「左蓝右红 / 左暖右冷」紧凑双色与无标点双侧布光、「拉近/拉远/拍近点/光打左半脸/调暗调暖」口语机位与调光、全平台画幅识别（小红书/抖音/B站/微信头像）、手部凝视与持物动作零冲突、国服流行审美词库（破碎感/清冷感/宿命感/纯欲/甜酷/神明少女/战损感/黑化眼神等）；3）TYPE-MOON 0.20 UI 全面焕新：深空玻璃质感卡片配月金角标与状态胶囊，自动拍照页新增 Brio 绿点连接徽章、9 风格实景光色圆点预览及 3D IK 姿/神/镜三行实时解析面板，GPose 导演浮窗新增 6 枚一键氛围芯片与实时灯色方块。"
+  "Changelog": "FF14 石之家高热度幻化摄影体系 + 世界顶级摄影大师光学 + TYPE-MOON 0.21 UI 深度二次精修（全 12 阶段 100.00% 通关 / 12,440 项断言零回归）：1）深度学习石之家高赞幻化封面（344★–3,759★）与大师摄影技法，编导体系由 16 重扩展至 24 重，新增 8 套石之家高赞长焦全身幻化风格（石之家全身画报/星月魔女哥特/神社巫女红白/水墨国风侠客/街头Y2K潮酷/纯白仙灵柔光/欧式宫廷巡礼/陈漫高级封面），上线一键「全身幻化」开关与 5 档画幅循环（16:9 / 3:4石之家 / 4:5杂志 / 9:16竖屏 / 2.39:1宽银幕）；2）实景服饰材质感知光学（Meter 实时测量深色暗调 DarkOutfit 与高饱和染剂 OutfitChroma）：暗黑哥特/重甲自动增强后颈轮廓分离光防死黑（最高 +34%），纯白礼服自动高光防爆消除死白，红白巫女/国风高饱和染剂自动切向石之家 153/146/133 中性瓷白面光保染剂原色；3）全种族智能防切顶与机位保护：维埃拉兔耳自动预留 +36cm 顶距绝不切耳尖，猫/龙耳角自动增高余量，拉拉菲尔锁定低/平视角绝不俯拍压矮；4）自然语言引擎新增石之家六大爆款主题、世界顶级大师风格（何藩/陈漫/川内伦子/安妮莱博维茨/彼得林德伯格/蜷川实花/杜可风/罗杰狄金斯）、147赞爆款「口型微张柔颌」微表情及超模交叉步/执扇/拂袖/托星盘/侧持面具等动作；5）TYPE-MOON 0.21 UI 两轮像素级自我批判升级：显式 3 项侧栏导航 + 侧栏摄影大师工坊实况卡 + 顶部磨砂面包屑 + 3 级景深玻璃卡片，自动拍照页用实时取景与三灯 RGB 雷达仪取代静态光圈，GPose 大师工坊浮窗新增 10 枚一键石之家/大师芯片、材质保护芯片与原生 ImDrawList 实时顶视三灯雷达。"
 }]
