@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.16.0.0",
+  "AssemblyVersion": "0.17.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.16.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.16.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.16.0.0.zip",
-  "LastUpdate": 1798535841,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
+  "LastUpdate": 1798538185,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "重大架构升级：1）彻底打通 FFXIV 7.x GPose 3D 实时灯光渲染对象（EventGPoseController + 0x0E0 → BrioLight → LightRenderObject），解决旧版仅写磁盘配置导致游戏内完全无彩光的历史根因，8 套影棚彩灯（绯红轮廓 / 电光青×洋红 / 巴洛克暖金 / 90°冰青窗影 / 深靛蓝月光 / 日落金辉 / 珠光高调 / 圣堂蓝光）现可真正实时点亮角色并在拍后完整复原；2）删除静态预设动作表，重写本地 3D 解析逆运动学引擎（PoseSolver + 2-Bone 手臂/腿部 IK + 躯干椭球与头颅防穿模 + 25+ 实时骨骼地标 + 角度/厘米数值解析 + 五指独立弯曲 + 掌心法线对齐 + 动态手部视线追踪），用户输入任意中文/英文需求即可在本地 3D 骨架上实时解算；3）重做「自动选景」为动态防重复编导（记忆近 4 次风格并结合每次微调色温/景别/角度/姿势变体），同时修复迎风展臂僵硬 T-pose 与月下独影手臂遮眼问题。"
+  "Changelog": "重大版本升级（历经 1,707 组高频词自训与 3D 骨骼/布光可视化多轮迭代）：1）新增「集体动作自动弹出自然语言摄影导演面板（GPoseDirector）」——玩家手动进入 /gpose 时自动弹出浮窗，输入一句自然语言画面描述（如「半张脸黑 坐在窗户边光照在半张脸的感觉 左手扶着下巴 右手端着咖啡 翘着二郎腿」），同时驱动 Brio 全身 3D IK 摆姿 + 实时 3D 投影彩灯（含 90° 窗边阴阳分割光与 CharaShadow 角色投影）+ 坐姿/站姿自适应闭环构图镜头，并支持一键微调、隐藏界面单拍与一键还原全部；2）彻底重构本地 3D IK 动作引擎：修复 FFXIV 真实 5 段腿骨链（j_asi_a→b→c→d→e），实现自然坐姿/翘二郎腿/盘腿/抱膝/鸭子坐/单膝跪地/正坐等全身姿态，新增前臂旋前与腕部拆分对齐、零基线五指绝对弯曲、智能双单手分配（完美支持「一手指天 一手指地」）与中文口语虚词归一（完美识别「打招呼」「比个耶」「敬个礼」等 1,700+ 高频表达）；3）升级自动拍照为十二重电影感动态避重编导（新增王家卫青橙/窗边半脸光/日系清透胶片/落日金边逆光），引入眼平锚点帽檐下眼神补光（彻底解决宽檐帽阴影导致面部发黑）与头周亮块杂物规避。"
 }]
