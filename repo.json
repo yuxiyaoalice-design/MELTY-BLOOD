@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.14.0.0",
+  "AssemblyVersion": "0.15.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.14.0.0.zip",
-  "LastUpdate": 1798532972,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.15.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.15.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.15.0.0.zip",
+  "LastUpdate": 1798534448,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "根治自动拍照“只拍到裙子/头顶出画”并强化 8 组姿势表现力：1）改用实时 Havok 骨架读取真实头部（j_kao）与眼部（j_f_eye_l/r）3D 世界坐标与真实帽顶高度，彻底摆脱 FFXIV Character.GetHeight() 仅返回约 1m 腰部枢纽高度的陷阱，同步修复三点棚拍灯位高度；2）将构图锁帧升级为 4 轮闭环视觉伺服（LockFrame），等待 Brio 调姿完全生效后再对真实眼线、头顶留白与焦段比例收敛，并设置防切头/防只拍裙子硬门槛（经 1280 次全 3D 虚拟 GPose 仿真 0 次切头/0 次眼线超差）；3）对照参考样片全面强化 8 种风格的手部、回眸、侧颜与 S 曲线轮廓，优化 16:9 宽屏半身/七分/全身景别比例。"
+  "Changelog": "彻底打破“打光千篇一律 / 风格雷同 / 动作单一”并新增自然语言自定义 Brio 动作导演：1）解除 GPose 灯光 RGB 人为 1.0 截断，释放 FFXIV 真实 0.0–4.0 色彩光强并拉近至角色头肩近距，将 8 种风格彻底拉出迥异色调（浓烈绯红 / 电光青×洋红 / 巴洛克暖金 / 90°冷蓝硬切 / 深蓝月光 / 日落金辉 / 珠光高调 / 圣堂蓝光）与迥异镜头语言（135mm 微距特写 / 低机位仰拍 / 高机位俯拍 / 70° 侧颜 / 6° 荷兰倾角 / 广角建筑）；2）重写 8 套完全不同的动作模板并新增真实 3D 掌心朝向对齐（修复抬手掌心外翻）与真实指关节轴弯曲（支持柔曲 / 张开 / 剪刀手比耶 / 剑指 / 握拳）；3）新增「自定义动作 · Brio」自然语言输入框、8 个快捷标签与 /tm pose 指令，支持自由组合左右手、头部视线/俯仰/歪头、转身与手势，可在 /gpose 内一键实时预览、反复微调、一键还原或直接带入自动拍照。"
 }]
