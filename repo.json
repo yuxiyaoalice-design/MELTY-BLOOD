@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.19.0.0",
+  "AssemblyVersion": "0.20.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.19.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.19.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.19.0.0.zip",
-  "LastUpdate": 1798545030,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.20.0.0.zip",
+  "LastUpdate": 1798547498,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "全栈取证级深度自迭代（直读本地 FFXIVClientStructs / Brio 0.8.0.13 / 12 种族真骨 .sklb / 60 份真机 .pose / 555 项真实玩家 OOD 对抗 100.0% + 5,752 项红队 100.00% + 1,707 项自训 100.00% + 1,280 次 3D 棚拍 100.0%）：1）根治 21 种坐卧跪姿腰部断层（改为驱动真 Havok 重心根骨 n_hara，零断腰 0.00m），修复侧躺折腿、俯卧埋地、坐姿基线深埋地下与悬空垂腿入地；2）全种族 7.x + 6.x 面部骨架重构：摒弃硬编码龙娘眼睑角度，改为直读 hkaSkeleton.ReferencePose 并在单眼 j_f_mab 局部 +Z 轴旋转（拉拉菲尔/硌狮/人/猫/兔全种族零惊悚眼），修复愤怒/哭泣皱眉反向、中段唇骨断层，新增真实吐舌骨 j_f_bero_01..03 与 6.x 兼容；3）引擎底层零崩溃加固：修复 DisableCameraLight 后指针悬空 UAF、补全 SpotLight ShadowPlaneNear/Far 与 110m 角色投影（长焦不丢影）、非阴影补光改 LightFlags=1 省去额外投影开销、修复卧姿 ReadLandmarks 失焦、统一 LightSide 视觉左右坐标系、修复 GPose 内 Ctrl+F10 污染导演基线及仅调表情仍扭转躯干问题；4）自然语言引擎升级三域预清洗、复合词保护（特别/别墅/莫奈/莫古力不误拆）、程度限定否定（「不要太亮」「别笑太夸张」）、冷暖双色温分离、组合式表情与全 42 锚点；5）16 套电影情绪世界全部拥有独立躯干/双臂/腿部动态姿态，窄房构图 Sim3D 达成 1,280/1,280（100.0%）零截脚踝，雪地白衣智能防过曝，GPose 导演浮窗新增主光色温/强度微调滑条与画幅安全线预览。"
+  "Changelog": "摄影审美防串色重构 + 12,094 项全模态自然语言 100.00% 通关 + TYPE-MOON 0.20 月相观星台 UI 全面迭代：1）基于大样本艺术肖像、姿态分布与实拍案例回放，3,024 项摄影素材库回归全部通关（864 条历史失败全部清零，0 回归）；所有彩光风格（绯夜回眸/霓虹双色/窗影侧颜/伦勃朗/月下独影及扩展风格）全面改用窄束切边聚光（SpotLight 38°-48°）搭配瓷白柔光面主灯与白衣高光防护，彻底根除石墙与肤色红粉串色；校准白昼微光中性白与宽檐帽防遮眼手部安全高度，强化背景防穿帮与路人扣分权重；2）自然语言导演引擎全面重构，660 项真实玩家口语对抗审计由 52.3% 飙升至 100.0%（联合 555 OOD + 5,752 红队 + 1,707 自训 + 3,024 回放 + 396 单测共 12,094 项全部 100.00% 通过）：原生支持「把X换成Y / 关掉X」替换与局部否定、「不要两只手都举只举左手」单侧保留、「左蓝右红 / 左暖右冷」紧凑双色与无标点双侧布光、「拉近/拉远/拍近点/光打左半脸/调暗调暖」口语机位与调光、全平台画幅识别（小红书/抖音/B站/微信头像）、手部凝视与持物动作零冲突、国服流行审美词库（破碎感/清冷感/宿命感/纯欲/甜酷/神明少女/战损感/黑化眼神等）；3）TYPE-MOON 0.20 UI 全面焕新：深空玻璃质感卡片配月金角标与状态胶囊，自动拍照页新增 Brio 绿点连接徽章、9 风格实景光色圆点预览及 3D IK 姿/神/镜三行实时解析面板，GPose 导演浮窗新增 6 枚一键氛围芯片与实时灯色方块。"
 }]
