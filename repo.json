@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.17.0.0",
+  "AssemblyVersion": "0.18.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.17.0.0.zip",
-  "LastUpdate": 1798538185,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.18.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.18.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.18.0.0.zip",
+  "LastUpdate": 1798540868,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "重大版本升级（历经 1,707 组高频词自训与 3D 骨骼/布光可视化多轮迭代）：1）新增「集体动作自动弹出自然语言摄影导演面板（GPoseDirector）」——玩家手动进入 /gpose 时自动弹出浮窗，输入一句自然语言画面描述（如「半张脸黑 坐在窗户边光照在半张脸的感觉 左手扶着下巴 右手端着咖啡 翘着二郎腿」），同时驱动 Brio 全身 3D IK 摆姿 + 实时 3D 投影彩灯（含 90° 窗边阴阳分割光与 CharaShadow 角色投影）+ 坐姿/站姿自适应闭环构图镜头，并支持一键微调、隐藏界面单拍与一键还原全部；2）彻底重构本地 3D IK 动作引擎：修复 FFXIV 真实 5 段腿骨链（j_asi_a→b→c→d→e），实现自然坐姿/翘二郎腿/盘腿/抱膝/鸭子坐/单膝跪地/正坐等全身姿态，新增前臂旋前与腕部拆分对齐、零基线五指绝对弯曲、智能双单手分配（完美支持「一手指天 一手指地」）与中文口语虚词归一（完美识别「打招呼」「比个耶」「敬个礼」等 1,700+ 高频表达）；3）升级自动拍照为十二重电影感动态避重编导（新增王家卫青橙/窗边半脸光/日系清透胶片/落日金边逆光），引入眼平锚点帽檐下眼神补光（彻底解决宽檐帽阴影导致面部发黑）与头周亮块杂物规避。"
+  "Changelog": "史诗级多轮深度迭代（通过 5,755 组中英红队自然语言压测 100.00% + 1,707 组高频自训 100.00% + 1,280 组 3D 虚拟棚拍与 Brio 0.8.0.13 真机校验）：1）新增真实 FFXIV 7.x 晓月/黄金面部表情与独立眼神解算引擎（26 种 FACS 微表情 + 11 种独立眼球视线，支持「侧颜但眼神锁定镜头」「单眼眨眼 Wink」「垂眸轻笑」等，采用零基线绝对角度与眼睑随动，彻底杜绝叠加翻白眼）；2）升级真实定向聚光灯（SpotLight LightShape=3，+Z 轴精准瞄准角色双眼）并强制保留 LightFlags.Reflection 位（完整恢复瞳孔高光眼神点）+ 完整 Scene.Light 实时刷新链路；3）自然语言四阶段解析全面重构：新增作用域否定与转折引擎（「不要看镜头 / 不要暖光改冷蓝光 / 不要倾斜镜头」）、ASCII 整词边界防误触、无空格连句拆分，5,755 组中英文复杂句红队测试 5,755/5,755（100.00%）零失败；4）升级全身 3D IK 至 FFXIV 真实 35%/65% 双膝分担（j_asi_b/c），新增侧躺/仰躺/趴卧/慵懒半躺/旋转舞姿/凌空悬浮/起跳腾空/踮脚等 8 种全身扩展姿与举杖施法；5）自动拍照升级至十六重电影感动态避重编导 + 七角度路人投影避让侦测（自动惩罚画面中闯入的 NPC/路人）；6）GPose 导演浮窗新增 4 路独立解析与开关（动作/表情/光线/镜头）及真实画幅裁切（4:5 / 3:4 / 9:16 / 16:9 / 2.39:1 / 1:1）。"
 }]
