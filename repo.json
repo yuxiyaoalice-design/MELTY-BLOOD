@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.24.0.0",
+  "AssemblyVersion": "0.25.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.24.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.24.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.24.0.0.zip",
-  "LastUpdate": 1798565171,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
+  "LastUpdate": 1798634063,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "真实 .sklb 1-DOF 肘铰链重铸 + FF14 原生 n_hhiji/n_hte/n_hkata 辅骨同步 + 芭蕾五指重算 + 指尖防穿腰带 + 40 重十系时尚大师动作全面重构（全 15 阶段 100.00% 通关 / 14,447 项核心断言 + 1,280 组 3D 仿真零警告）：1）彻底根除「手肘拧毛巾 / 侧向脱臼弯折」：基于全 16 种族真实 .sklb 局域轴重构 SolveTwoBoneIK，锁定上臂 j_ude_a 局域 +Z 与屈肘平面法向完全重合，使手肘 j_ude_b 严格仅绕局域 -Z 单自由度自然弯折（实测全部 40 重编导 dX = 0.0°、dY = 0.0°），并严格同步 FF14 原生肘褶辅骨 n_hhiji（+0.50×屈肘角）与三角肌辅骨 n_hkata（-0.50×上臂扭转）；2）彻底根除「手腕麻花 / 托盘折腕」：AlignPalm 永不对 j_ude_b 施加轴向扭转，先将 j_te 归零至前臂轴再限制自然旋前旋后（≤58°），并由原生桡骨辅骨 n_hte 精准分担 50% 扭转（单环 ≤29°），同步收紧 AimWrist 腕部柔弧上限（自然垂手 ≤14° / 时尚微弧 ≤18°）；3）彻底根除「反折异形大拇指 / 僵硬海星爪」：基于真实 Brio 人工姿态与全种族 .sklb 局域静息四元数（含拉拉菲尔独立拇指基轴）重写 PoseFingers5，全部五指严格绕局域 -Z 自然渐变微曲（食→中→无名→小指 1.52× 芭蕾指节梯度），大拇指自然内收对掌零反折；4）新增骨盆/腰带/胯部体积碰撞与解算后 2 轮五指指尖防穿模闭环（MeasureFingertipBodyPush），彻底杜绝手指戳进腰带、马甲或长裤；5）全面重塑 40 重编导动作至十系不重样时尚大师库（彻底清除半空悬爪与同质化摸锁骨，所有叉腰动作统一肘向后收呈现修长 T 台线条）。"
+  "Changelog": "2.2m 电影短光塑形与防白衣溢光 + 超模 3/4 转胯窄步站姿 + 开胸留白 40 重姿态重构 + 满画幅长焦构图 + TYPE-MOON ATELIER 0.25 哈苏高定界面进化（全 15 阶段 100.00% 通关 / 14,491 项核心断言 + 1,280 组 3D 仿真零警告）：1）彻底根除「扁平灰暗闪光灯 + 白衣袖口发白光晕」：PhotoScene 将影棚灯位真实外拉至 1.65m–2.25m 标准影棚距离（告别 0.75m 贴脸过曝泛白与下半身漆黑断层），全身模式聚光瞄准上胸并自动扩束覆盖发丝至靴尖；全 40 重编导全面升级 48°–65° 高位短光塑形 + 强后颈互补色轮廓分离，暗景自动关停扁平角色补光（CharacterLighting=0）并衰减副补光保持 5:1 电影暗部质感，防死黑模式永不推高正面光杜绝白衣溢光；2）彻底根除「方正朝前傻站 / 40cm 大字劈叉」：BonePose 新增全身整体 3/4 转胯（骨盆与双腿同步斜转 20°–38° + 胸椎 S 曲线回拧），重铸 Contrapposto 为超模 70/30 窄步 S 曲线重心腿与 StepForward 跑道交叉步；3）全面清除「僵硬横臂挡领带 / 手藏屁股后」动作，40 重编导全部保持领口胸线敞开与臂下透气留白；4）满画幅 105mm 长焦构图（头顶留白收紧至 7–9%，告别 20% 黑洞天花板），新增地面反光板惩罚与暗洞自动七分特写优化；5）UI 迭代至 ATELIER 0.25 哈苏高定版：取景器下方上线「智能 / 半身 / 七分 / 全身」四档景别直控与鎏金快门，右栏升级「光影影调与护盾」双排直控（电影反差 / 柔美清透 / 霓虹双色 / 原色纪实 × 4 档材质护盾），GPose 导演浮窗同步新增影调快切。"
 }]
