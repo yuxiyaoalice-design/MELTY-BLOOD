@@ -2,7 +2,7 @@
   "Author": "TYPE-MOON",
   "Name": "TYPE-MOON",
   "InternalName": "MeltyBlood",
-  "AssemblyVersion": "0.25.0.0",
+  "AssemblyVersion": "0.26.0.0",
   "Punchline": "宣告——汝之身体在我之下，我之命运在汝剑之上。",
   "Description": "宣告——\n汝之身体在我之下，我之命运在汝剑之上。\n若遵从圣杯之召唤，若愿顺从此意、此理，则回应吧！\n在此起誓——\n吾乃成就世间一切善行之人，吾乃传达世间一切恶行之人。\n缠绕汝三大言灵七天，自抑止之轮而来，天秤的守护者啊！",
   "ApplicableVersion": "any",
@@ -16,12 +16,12 @@
     "TYPE-MOON"
   ],
   "RepoUrl": "https://github.com/yuxiyaoalice-design/MELTY-BLOOD",
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
-  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
-  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.25.0.0.zip",
-  "LastUpdate": 1798634063,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.26.0.0.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.26.0.0.zip",
+  "DownloadLinkTesting": "https://raw.githubusercontent.com/yuxiyaoalice-design/MELTY-BLOOD/main/TYPE-MOON-0.26.0.0.zip",
+  "LastUpdate": 1798641894,
   "DownloadCount": 0,
   "IsHide": false,
   "IsTestingExclusive": false,
-  "Changelog": "2.2m 电影短光塑形与防白衣溢光 + 超模 3/4 转胯窄步站姿 + 开胸留白 40 重姿态重构 + 满画幅长焦构图 + TYPE-MOON ATELIER 0.25 哈苏高定界面进化（全 15 阶段 100.00% 通关 / 14,491 项核心断言 + 1,280 组 3D 仿真零警告）：1）彻底根除「扁平灰暗闪光灯 + 白衣袖口发白光晕」：PhotoScene 将影棚灯位真实外拉至 1.65m–2.25m 标准影棚距离（告别 0.75m 贴脸过曝泛白与下半身漆黑断层），全身模式聚光瞄准上胸并自动扩束覆盖发丝至靴尖；全 40 重编导全面升级 48°–65° 高位短光塑形 + 强后颈互补色轮廓分离，暗景自动关停扁平角色补光（CharacterLighting=0）并衰减副补光保持 5:1 电影暗部质感，防死黑模式永不推高正面光杜绝白衣溢光；2）彻底根除「方正朝前傻站 / 40cm 大字劈叉」：BonePose 新增全身整体 3/4 转胯（骨盆与双腿同步斜转 20°–38° + 胸椎 S 曲线回拧），重铸 Contrapposto 为超模 70/30 窄步 S 曲线重心腿与 StepForward 跑道交叉步；3）全面清除「僵硬横臂挡领带 / 手藏屁股后」动作，40 重编导全部保持领口胸线敞开与臂下透气留白；4）满画幅 105mm 长焦构图（头顶留白收紧至 7–9%，告别 20% 黑洞天花板），新增地面反光板惩罚与暗洞自动七分特写优化；5）UI 迭代至 ATELIER 0.25 哈苏高定版：取景器下方上线「智能 / 半身 / 七分 / 全身」四档景别直控与鎏金快门，右栏升级「光影影调与护盾」双排直控（电影反差 / 柔美清透 / 霓虹双色 / 原色纪实 × 4 档材质护盾），GPose 导演浮窗同步新增影调快切。"
+  "Changelog": "彻底根除拍照退出游戏崩溃（双层 Brio 异步退出保护）+ 40 重优雅叙事姿态重构（零遮脸/零捂裆/零横腹）+ 成片意境诗意命名引擎 + 白衣抗 HDR 光晕限幅 + TYPE-MOON ATELIER 0.26 叙事美学界面进化（全 15 阶段 100.00% 通关 / 14,577 项核心断言 + 1,280 组 3D 仿真零警告）：1）根除拍照完成瞬间游戏直接崩溃：实机崩溃日志定位原因为 PhotoScene.Restore(exit:true) 在调用 Brio.LoadPoseFromJson.V3 触发 Brio 内部异步 StopSpeedAndResetTimeline 回调约 1.1s 之前即刻调用 ui->ExitGPose() 销毁合影角色，导致 Brio 线程抛出 SkeletonPosingCapability 未处理异常；现采用双层根治——自动退出合影时改用 DetachForExit() 零 IPC 释放物理并交由游戏原生退出销毁克隆体，同时若在摆姿后 1.85s 内提前取消则由 PhotoRun 非阻塞 Phase.Exiting 保护窗等待 Brio 回调安全落定后再退合影；2）彻底重构 40 重优雅女性时尚姿态，新增 FACE_BLOCK / GROIN_HAND / STOMACH_BAR 三重解剖审美硬锁，100% 清除挡脸糊眼手、裤裆区捂裆手与横腹胃痛手，重塑外耳畔轻挽发丝、锁骨轻抚、外腰三角叉腰、掌心承光与水墨执诀等 40 种有明确叙事表达的经典动作；3）上线成片意境诗意命名引擎（PhotoFile.BuildStoryPath + Portrait.StoryTitle + BuildPromptStoryTitle）：自动拍照与 GPose 导演保存的每张 PNG 均按本张照片所表达的光影与情感主题自动命名（如「星月哥特·冷蓝轮廓勾勒暗夜孤傲的优雅剪影_20261230_221508.png」）；4）PhotoScene 实机渲染管线追加 HDR 抗泛白光晕限幅与 FalloffFactor>=1.45 防御；5）UI 升级至 ATELIER 0.26：首页、取景器、风格卡片、拍摄记录与 GPose 导演窗同步上线实时「成片意境命名」预览。"
 }]
